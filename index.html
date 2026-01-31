@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>myloveA 🤍</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital@0;1&family=Great+Vibes&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      background: linear-gradient(135deg, #f7eee7, #fde7e2);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Playfair Display', serif;
+      overflow: hidden;
+    }
+
+    .heart {
+      position: absolute;
+      color: rgba(200, 120, 140, 0.35);
+      font-size: 18px;
+      animation: floatUp 8s linear infinite;
+    }
+
+    @keyframes floatUp {
+      from { transform: translateY(100vh); opacity: 0; }
+      to { transform: translateY(-10vh); opacity: 1; }
+    }
+
+    .sticker {
+      position: absolute;
+      font-size: 40px;
+      animation: floatSticker 6s ease-in-out infinite;
+    }
+
+    @keyframes floatSticker {
+      0%,100% { transform: translateY(0); }
+      50% { transform: translateY(-15px); }
+    }
+
+    .card {
+      background: rgba(255,255,255,0.95);
+      border-radius: 30px;
+      padding: 42px 36px;
+      max-width: 400px;
+      text-align: center;
+      box-shadow: 0 30px 70px rgba(0,0,0,0.18);
+      animation: fadeIn 2.5s ease;
+      z-index: 2;
+    }
+
+    h1 {
+      font-family: 'Great Vibes', cursive;
+      font-size: 46px;
+      color: #9a3f4d;
+      margin-bottom: 12px;
+    }
+
+    p {
+      font-size: 16px;
+      color: #5a4a4a;
+      line-height: 1.75;
+      margin-bottom: 15px;
+    }
+
+    h2 {
+      font-size: 20px;
+      font-style: italic;
+      color: #9a3f4d;
+      margin-top: 22px;
+    }
+
+    button {
+      margin-top: 26px;
+      padding: 12px 36px;
+      border-radius: 40px;
+      border: 1px solid #9a3f4d;
+      background: transparent;
+      color: #9a3f4d;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.4s;
+      font-family: 'Playfair Display', serif;
+    }
+
+    button:hover {
+      background: #9a3f4d;
+      color: white;
+    }
+
+    #yesMessage {
+      display: none;
+      margin-top: 30px;
+      font-family: 'Great Vibes', cursive;
+      font-size: 26px;
+      color: #9a3f4d;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(40px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+
+<body>
+
+<script>
+  for (let i = 0; i < 22; i++) {
+    let heart = document.createElement("div");
+    heart.className = "heart";
+    heart.innerHTML = "🤍";
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.animationDuration = (6 + Math.random() * 6) + "s";
+    document.body.appendChild(heart);
+  }
+
+  const stickers = ["🐻🎩", "🐻👑", "🐻🩰", "🐻🎀"];
+  for (let i = 0; i < 6; i++) {
+    let s = document.createElement("div");
+    s.className = "sticker";
+    s.innerHTML = stickers[Math.floor(Math.random() * stickers.length)];
+    s.style.left = Math.random() * 90 + "vw";
+    s.style.top = Math.random() * 90 + "vh";
+    document.body.appendChild(s);
+  }
+</script>
+
+<div class="card">
+  <h1>My Dearest Arpiso,</h1>
+
+  <p>
+    In a world that often feels loud and uncertain,  
+    you became my calm —  
+    my safest thought, my quiet strength.
+  </p>
+
+  <p>
+    Loving you is not a moment,  
+    it is a choice I make gently,  
+    every single day.
+  </p>
+
+  <p>
+    If this were a grand European ballroom,  
+    I would still look for you first —  
+    in every room, in every lifetime.
+  </p>
+
+  <h2>
+    So tell me, my love…  
+    will you be my Valentine? 🤍
+  </h2>
+
+  <button onclick="document.getElementById('yesMessage').style.display='block'">
+    Yes, My Love 🤍
+  </button>
+
+  <div id="yesMessage">
+    You are my home,  
+    my heart’s decision,  
+    my always.  
+    — yours, myloveA
+  </div>
+</div>
+
+</body>
+</html>
